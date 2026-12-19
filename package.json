@@ -1,0 +1,10 @@
+{
+  "name": "vyntrix-testing-agent",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Discovers and runs Node.js test suites in isolated subprocesses and reports exact pass/fail metrics.",
+  "scripts": {
+    "start": "node src/cli.mjs",
+    "test": "node --test test/agent.test.mjs"
+  }
+}
